@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astro Layer Processor</title>
+  <style>
+    html,
+    body {
+      height: 100%;
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #555;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: calc(100vh - 20px);
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 300px;
+      background-color: #555;
+      padding: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    #runBtn {
+      background-color: #333;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    #runBtn:hover {
+      background-color: #888;
+    }
+
+    #log {
+      padding: 10px;
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+      background-color: #333;
+      color: #fff;
+      font-family: monospace;
+      font-size: 12px;
+      border-radius: 4px;
+      white-space: pre-wrap;
+      box-sizing: border-box;
+    }
+
+    h3 {
+      text-align: center;
+      margin-top: 5px;
+      margin-bottom: 5px;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h3>Astro Layer Processor</h3>
+    <button id="runBtn">Select folder & run</button>
+    <div id="log">Select folder with TIFF images...</div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+
+</html>
